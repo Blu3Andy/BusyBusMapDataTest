@@ -152,7 +152,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   dot: {fileID: 5373205035043965497, guid: 4f83dc6d22ca4334ab61ef5b306533dc, type: 3}
+  street: {fileID: 8331573730111609878, guid: 06ead50de10c3d646a2c6287a180a001, type: 3}
   geoJsonFile: {fileID: 4900000, guid: b03667d148499694ca6743000ceebf9e, type: 3}
+  shrincFactor: 10
 --- !u!4 &334459310
 Transform:
   m_ObjectHideFlags: 0
